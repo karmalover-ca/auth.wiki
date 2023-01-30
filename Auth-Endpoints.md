@@ -37,7 +37,6 @@ Request example
     "username": "example",
     "password": "examplePassword",
     "scopes": [ "scope.example", "scope.exmapleTwo" ]
-    "email": "example@example.com"
 }
 ```
 
@@ -57,8 +56,7 @@ Request example
 {
     "username": "example",
     "password": "examplePassword",
-    "name": "Dr. Placeholder McDoctorate",
-    "email": "example@example.com"
+    "name": "Dr. Placeholder McDoctorate"
 }
 ```
 
@@ -136,8 +134,7 @@ Response example `status 200`
         "scope.exampleTwo"
     ],
     "name": "Dr. Placeholder McDoctorate",
-    "creator": "exampleAdmin",
-    "email": "example@example.com"
+    "creator": "exampleAdmin"
 }
 ```
 
@@ -159,8 +156,7 @@ Response example `status 200`
             "scope.exampleTwo"
         ],
         "name": "Dr. Placeholder McDoctorate",
-        "creator": "exampleAdmin",
-        "email": "example@example.com"
+        "creator": "exampleAdmin"
     }.
     {
         "username": "exampleTwo",
@@ -169,8 +165,7 @@ Response example `status 200`
             "scope.exampleTwo"
         ],
         "name": "Dr. Placeholder McDoctorate Jr.",
-        "creator": "exampleAdmin",
-        "email": "exampleTwo@example.com"
+        "creator": "exampleAdmin"
     }
 ]
 ```
@@ -189,8 +184,7 @@ Request example
         "scope.exampleTwo"
     ],
     "name": "Dr. Placeholder McDoctorate",
-    "creator": "exampleAdmin",
-    "email": "example@example.com"
+    "creator": "exampleAdmin"
 }
 ```
 
